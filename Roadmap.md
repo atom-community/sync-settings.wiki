@@ -1,4 +1,4 @@
-This is an overview of the roadmap for the Sync Settings package for Atom. As this is a privately and community driven package, the roadmap is subject to changes.
+This is an overview of the roadmap for the [Sync Settings](https://atom.io/packages/sync-settings) package for [Atom](https://atom.io). As this is a privately and [community](https://github.com/Hackafe/atom-sync-settings/graphs/contributors) driven package, the roadmap is subject to changes.
 
 ### [Milestone v0.1.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.1.0)
 * See [changelog](https://github.com/Hackafe/atom-sync-settings/blob/master/CHANGELOG.md).
