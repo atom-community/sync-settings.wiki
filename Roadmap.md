@@ -19,9 +19,9 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 * See [changelog](https://github.com/Hackafe/atom-sync-settings/blob/master/CHANGELOG.md).
 
 ### [Milestone v0.5.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.5.0)
-* 
+* See [changelog](https://github.com/Hackafe/atom-sync-settings/blob/master/CHANGELOG.md).
 
-### [Milestone v0.5.0+](https://github.com/Hackafe/atom-sync-settings/milestones/v0.5.0+)
+### [Milestone vNext](https://github.com/Hackafe/atom-sync-settings/milestones/vNext)
 * 
 
 ### [Milestone v1.x.x](https://github.com/Hackafe/atom-sync-settings/milestones/v1.x.x)
