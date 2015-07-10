@@ -13,7 +13,7 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 * [#37 Option only to sync Community Packages](https://github.com/Hackafe/atom-sync-settings/issues/37)
 
 ### [Milestone v1.x.x](https://github.com/Hackafe/atom-sync-settings/milestones/v1.x.x)
-* [#97 Refactor code into smaller and reusable classes](/Hackafe/atom-sync-settings/pull/97)
+* [#79 Code refactor](https://github.com/Hackafe/atom-sync-settings/issues/79) → [#97](/Hackafe/atom-sync-settings/pull/97)
 * Automatic and transparent synchronization of all changes
 
 ### [Milestone Pony](https://github.com/Hackafe/atom-sync-settings/milestones/Pony)
