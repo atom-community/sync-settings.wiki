@@ -6,7 +6,7 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 * [#88 Notify about newer backup](/Hackafe/atom-sync-settings/pull/88)
 * [#98 Protect token](/Hackafe/atom-sync-settings/issues/98)
 
-### [Milestone v0.6.1](https://github.com/Hackafe/atom-sync-settings/milestones/vNext)
+### [Milestone v0.7.0](https://github.com/Hackafe/atom-sync-settings/milestones/vNext)
 * [#97 Refactor code into smaller and reusable classes](/Hackafe/atom-sync-settings/pull/97)
 
 ### [Milestone v1.x.x](https://github.com/Hackafe/atom-sync-settings/milestones/v1.x.x)
