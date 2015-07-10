@@ -8,9 +8,10 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 * [#98 Protect token](/Hackafe/atom-sync-settings/issues/98)
 
 ### [Milestone v0.7.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.7.0)
-* [#91 Sync package removals](https://github.com/Hackafe/atom-sync-settings/issues/91)
-* [#83 Package ordering issue](https://github.com/Hackafe/atom-sync-settings/issues/83)
 * [#37 Option only to sync Community Packages](https://github.com/Hackafe/atom-sync-settings/issues/37)
+* [#83 Package ordering issue](https://github.com/Hackafe/atom-sync-settings/issues/83)
+* [#91 Sync package removals](https://github.com/Hackafe/atom-sync-settings/issues/91)
+* [#92 Keep local disabled status of package](https://github.com/Hackafe/atom-sync-settings/issues/92)
 
 ### [Milestone v1.x.x](https://github.com/Hackafe/atom-sync-settings/milestones/v1.x.x)
 * [#79 Code refactor](https://github.com/Hackafe/atom-sync-settings/issues/79) → [#97](/Hackafe/atom-sync-settings/pull/97)
