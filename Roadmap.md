@@ -2,11 +2,11 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 
 ## Upcoming
 
-### [Milestone v0.6.0](https://github.com/Hackafe/atom-sync-settings/milestones/vNext)
+### [Milestone v0.6.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.6.0)
 * [#88 Notify about newer backup](/Hackafe/atom-sync-settings/pull/88)
 * [#98 Protect token](/Hackafe/atom-sync-settings/issues/98)
 
-### [Milestone v0.7.0](https://github.com/Hackafe/atom-sync-settings/milestones/vNext)
+### [Milestone v0.7.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.7.0)
 * [#91 Sync package removals](https://github.com/Hackafe/atom-sync-settings/issues/91)
 * [#83 Package ordering issue](https://github.com/Hackafe/atom-sync-settings/issues/83)
 * [#37 Option only to sync Community Packages](https://github.com/Hackafe/atom-sync-settings/issues/37)
