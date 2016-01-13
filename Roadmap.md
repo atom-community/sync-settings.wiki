@@ -2,16 +2,12 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 
 ## Upcoming
 
-### [Milestone v0.6.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.6.0)
-* [#81 Check for updated backup](https://github.com/Hackafe/atom-sync-settings/issues/81) → [#88](/Hackafe/atom-sync-settings/pull/88)
-* [#82 Track usage](https://github.com/Hackafe/atom-sync-settings/issues/82) → [#89](https://github.com/Hackafe/atom-sync-settings/pull/89)
-* [#98 Protect token](/Hackafe/atom-sync-settings/issues/98)
-
 ### [Milestone v0.7.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.7.0)
 * [#37 Option only to sync Community Packages](https://github.com/Hackafe/atom-sync-settings/issues/37)
 * [#83 Package ordering issue](https://github.com/Hackafe/atom-sync-settings/issues/83) -> [#149](https://github.com/Hackafe/atom-sync-settings/pull/149)
 * [#91 Sync package removals](https://github.com/Hackafe/atom-sync-settings/issues/91)
 * [#92 Keep local disabled status of package](https://github.com/Hackafe/atom-sync-settings/issues/92)
+* [#98 Protect token](/Hackafe/atom-sync-settings/issues/98)
 
 ### [Milestone v1.x.x](https://github.com/Hackafe/atom-sync-settings/milestones/v1.x.x)
 * [#79 Code refactor](https://github.com/Hackafe/atom-sync-settings/issues/79) → [#97](/Hackafe/atom-sync-settings/pull/97)
@@ -21,6 +17,9 @@ This is an overview of the roadmap for the [Sync Settings](https://atom.io/packa
 * API for other packages to hook into the sync process
 
 ## Past
+
+### [Milestone v0.6.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.6.0)
+* See [changelog](https://github.com/Hackafe/atom-sync-settings/blob/master/CHANGELOG.md).
 
 ### [Milestone v0.5.0](https://github.com/Hackafe/atom-sync-settings/milestones/v0.5.0)
 * See [changelog](https://github.com/Hackafe/atom-sync-settings/blob/master/CHANGELOG.md).
